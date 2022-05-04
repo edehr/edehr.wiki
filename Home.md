@@ -3,9 +3,30 @@ Welcome to the EdEHR
 
 # Release notes
 
-v1.1.13
-Instructor not allowed to edit content while evaluating student work
+v1.1.15
+* Improve how dialogs are moved around and how they appear and operate on tablets (touch devices)
+* Tighten up the EHR layouts
+* Adjust side panel EHR page navigation. This listing of pages now scrolls making it easy to get to a page.
+* Adjust layouts for smaller devices (tablets)
+* Add chevron arrows to the top level groups to help users notice these grouping elements. Will validate with users.
+* Place cancel and, if used, save button at the top of dialogs to make it easier to close them, especially if they are very long. 
 
+
+v1.1.14
+* Add new datatypes VisitDay and VisitTime
+** VisitDay is the current hospital visit day: 0, 1, 2, 3, 4
+** VisitTime is presented as a drop down list with options from 00:00, 00:30, 01:00, .... 23:30
+* Made adjustments to all existing fields previously call day
+* Changed fields with date before the simulation to accept text and added helper hint to say things like "one month before visit", "2 years ago", etc.
+* Added numeric validation on the Vital page
+* Fix some LTI error handling.  For example, if a LMS configuration uses the wrong key or secret the user will now see an error message and not just a spinning wheel.
+
+
+v1.1.13
+* Prevent instructor from editing content while evaluating student work
+* Fix defect in API error handling
+* Create a means to edit the demo LMS activities
+* fix how we obtain the app version (e.g. v.1.13)
 
 v1.1.12
 * Add blood analysis form and hematology page
