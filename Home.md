@@ -1,16 +1,24 @@
-Welcome to the edehr wiki!
+Welcome to the EdEHR 
 
-Release notes
+
+# Release notes
+
+v1.1.13
+Instructor not allowed to edit content while evaluating student work
+
 
 v1.1.12
-add blood analysis and review WIP forms and page
-enhance lab requisition ehr form
-read sheet via api and run generation
-add comments and remove datacase
-trim and massage api sheet data to match previous format
-
-Formerly, we'd copy and paste the cells to the text file. This action added double quotes around multiline data and trimmed extra spaces from elements of multiline data.
-wip
+* Add blood analysis form and hematology page
+* Enhance lab requisition ehr form
+* Automate the extraction of EHR configuration from the spreadsheet.
+* On the EHR configuration spreadsheet
+** Add comments field and remove datacase field
+* In the automation trim data to match previous format
+* Fix server scripts and package lock file
+* Need to require the package-lock file is version 1
+** Add a unit test to verify.
+* Discover npm scripts did not glob all files as expected. Must quote file patterns.
+** Then had to fix many lint errors.
 
 
 
