@@ -33,13 +33,13 @@ v1.1.12
 * Enhance lab requisition ehr form
 * Automate the extraction of EHR configuration from the spreadsheet.
 * On the EHR configuration spreadsheet
-** Add comments field and remove datacase field
+ * Add comments field and remove datacase field
 * In the automation trim data to match previous format
 * Fix server scripts and package lock file
 * Need to require the package-lock file is version 1
-** Add a unit test to verify.
+ * Add a unit test to verify.
 * Discover npm scripts did not glob all files as expected. Must quote file patterns.
-** Then had to fix many lint errors.
+ * Then had to fix many lint errors.
 
 
 
