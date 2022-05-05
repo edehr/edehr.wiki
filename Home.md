@@ -4,6 +4,12 @@ Welcome to the EdEHR
 # Release notes
 
 v1.1.15
+* two changes to privacy policy
+   * change "Access logs. As most websites on the internet" to "Like most websites on the internet"
+   * remove the line "At this time the Services also collect your email address as entered into your LMS.  This data is not used and a future version of the Services will stop collecting it."  The EdEHR no longer collects user email addresses.
+* Some minor text edits on the home and about pages.
+* The BCCampuse environment scan report from 2018 is no longer available at http://solr.bccampus.ca:8001/bcc/file/cfc0515c-296f-4711-9811-8be605e661e4/1/EdEHR_Env_Scan_June%204_2018-%20Published.pdf.  A copy is not available via https://edehr.org/assets/EdEHR_Env_Scan_June 4_2018-Published.pdf
+
 * Improve how dialogs are moved around and how they appear and operate on tablets (touch devices)
 * Tighten up the EHR layouts
 * Adjust side panel EHR page navigation. This listing of pages now scrolls making it easy to get to a page.
