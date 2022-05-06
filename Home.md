@@ -4,6 +4,12 @@ Welcome to the EdEHR
 # Release notes
 
 v1.1.15
+* Patient information
+   * Able to retrieve and use patient information in a number of locations, including banners and in new data fields
+   * New patient data handling
+   * New display form field to show patient name, DoB, location etc.
+   * Revise the EHR banner with patient data
+   * Support patient for types:  ehrDOB,    ehrPHN,     ehrPatientName,    ehrLocation
 * two changes to privacy policy
    * change "Access logs. As most websites on the internet" to "Like most websites on the internet"
    * remove the line "At this time the Services also collect your email address as entered into your LMS.  This data is not used and a future version of the Services will stop collecting it."  The EdEHR no longer collects user email addresses.
