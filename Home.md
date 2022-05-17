@@ -2,6 +2,12 @@ Welcome to the EdEHR
 
 
 # Release notes
+v1.1.16
+* Privacy policy updated. Main change removed any mention of collecting user's email address. EdEHR no longer does this.
+* Improved the EHR patient information banner.
+* Stylistic changes
+* Add an EHR only demo feature so everyone can see what the EHR looks like without needing to set up a learning management system or the need to run the full demo (available by request to info@edehr.org)
+
 
 v1.1.15
 * Patient information
