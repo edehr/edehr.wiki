@@ -1,15 +1,27 @@
-Welcome to the EdEHR 
-
+Welcome to the Educational Electronic Health Record (EdEHR) 
 
 # Release notes
-v1.1.16
+
+## v1.1.17.hf
+
+* Add a new way to display a row of a ehr table as a pdf like report.
+* Begin work on a Hematology custom page
+* Fix typo Sanginous to Sanguineous
+* Continue work on the EHR only demonstration mode adding actions to the navigation side panel (describe activity, scratch pad and as submit note for the user).
+* See hotfix in version v1.1.16.
+
+
+## v1.1.16.hotfix
+* Critical fix required to prevent the demonstration mode logout from deleting the main consumer data. Fortunately this only affected one user with no critical data loss. The hotfix prevents the logout from calling the API. See comments in the code to address the problem long term.
+
+## v1.1.16
 * Privacy policy updated. Main change removed any mention of collecting user's email address. EdEHR no longer does this.
 * Improved the EHR patient information banner.
 * Stylistic changes
 * Add an EHR only demo feature so everyone can see what the EHR looks like without needing to set up a learning management system or the need to run the full demo (available by request to info@edehr.org)
 
 
-v1.1.15
+## v1.1.15
 * Patient information
    * Able to retrieve and use patient information in a number of locations, including banners and in new data fields
    * New patient data handling
@@ -30,7 +42,7 @@ v1.1.15
 * Place cancel and, if used, save button at the top of dialogs to make it easier to close them, especially if they are very long. 
 
 
-v1.1.14
+## v1.1.14
 * Add new datatypes VisitDay and VisitTime
 ** VisitDay is the current hospital visit day: 0, 1, 2, 3, 4
 ** VisitTime is presented as a drop down list with options from 00:00, 00:30, 01:00, .... 23:30
@@ -40,13 +52,13 @@ v1.1.14
 * Fix some LTI error handling.  For example, if a LMS configuration uses the wrong key or secret the user will now see an error message and not just a spinning wheel.
 
 
-v1.1.13
+## v1.1.13
 * Prevent instructor from editing content while evaluating student work
 * Fix defect in API error handling
 * Create a means to edit the demo LMS activities
 * fix how we obtain the app version (e.g. v.1.13)
 
-v1.1.12
+## v1.1.12
 * Add blood analysis form and hematology page
 * Enhance lab requisition ehr form
 * Automate the extraction of EHR configuration from the spreadsheet.
@@ -60,10 +72,7 @@ v1.1.12
    * Then had to fix many lint errors.
 
 
-
-
-
-v1.1.11
+## v1.1.11
 * Server side tooling
 * Add API end points. Include query consumers/seeds and clean up old demo consumers and objects
 * API token needed to access these end points.
@@ -73,7 +82,7 @@ v1.1.11
 * Update demo unit test to reflect changes to demo user list
 
 
-V1.1.10
+## V1.1.10
 * Add ability for user (instructor) to switch role (student)
 * In the evaluation section make the return to classlist affordance a button and place it in a more logical location
 
