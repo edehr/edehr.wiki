@@ -2,20 +2,20 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 
 # Release notes
 
-## ## v1.1.18.hf
+## v1.1.19.hf
 * Four significant additions: New ehr context banner, rewrite the About page, new calculating EHR types to support Hematology, and allow EHR users to submit, optional and completely anonymous feedback.
 * Context banner, In preparation of providing simulation controls (care giver name, profession, encounter day and time).
 Moved the EHR context banner to just under the second top level menu.  Now there is the application level (Home, About, etc) then, for instructors there is a second level with actions for instructors and content creators, and now for all a new level for users viewing and working with EHR pages there is now the simulation context banner.
 Substantial simplification of the evaluating instructor and student's experience with this area.  Cut out a lot of complicated code that attempted to do way too much. For example instructors no longer have a save and next button while evaluating students. It was too complex. And the 'submit' button on the navigation panel is replaced with a submit button on the EHR level
 * About page text
-** Rewrote the About page with more details about the history of EdEHR.  Also added content for edehr.org when the host server is the edehr.org server.  This includes the edehr.org Terms and Conditions and Privacy Policy.
-** Add mailto link conversion in the text to html directive to support the mailto edehr.org
+* * Rewrote the About page with more details about the history of EdEHR.  Also added content for edehr.org when the host server is the edehr.org server.  This includes the edehr.org Terms and Conditions and Privacy Policy.
+* *  Add mailto link conversion in the text to html directive to support the mailto edehr.org
 
 * Add new calculation types to support Hematology
-** multiply each source value by a factor "multiply(0.25)" and "multiply(1.25)" to get a +- 25% range
-** average of all source inputs
-** product of all source inputs (a * b * c * ...)
-** Hematology forms use these new types
+* * multiply each source value by a factor "multiply(0.25)" and "multiply(1.25)" to get a +- 25% range
+* * average of all source inputs
+* * product of all source inputs (a * b * c * ...)
+* * Hematology forms use these new types
 
 * Reintroduced the collection of feedback from students after submission.
 
