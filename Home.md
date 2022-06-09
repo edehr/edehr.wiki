@@ -2,13 +2,27 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 
 # Release notes
 
+## v1.1.18.hf
+* Hematology custom page with two tables: CBC and PBF
+** The key feature required is for the create a PBF dialog to appear based on a button on every CBC data row. The PBF dialog needs to embed the CBC row data. 
+* Add ehr_embedded to the dataInputTypes and embedRef to the elementProperties
+Redo the events that operate the report pdf-like view. Using the event bus to allow for other components to manage the event rather than limit to just the parent component.
+* Add new properties to EHR Inputs tableAction and tableActionLabel to control this one-row-opens-another table's create dialog. With these new properties we can no easily create this action in other parts of the ehr simply through a configuration change.
+* All tables now use the label property as a title on the main page (table display) and as a title when using the dialog form; either as input or as read only.
+
+* Minor
+** AppDialog fix scrolling by setting height of the inner ehr content.
+** Add a seed for ehr only demo mode for the development mode. This is useful for trying things out in development.
+** Compact form layout and update PBF report icon
+* Keep hotfix from version v1.1.16.
+
 ## v1.1.17.hf
 
 * Add a new way to display a row of a ehr table as a pdf like report.
 * Begin work on a Hematology custom page
 * Fix typo Sanginous to Sanguineous
 * Continue work on the EHR only demonstration mode adding actions to the navigation side panel (describe activity, scratch pad and as submit note for the user).
-* See hotfix in version v1.1.16.
+* Keep hotfix from version v1.1.16.
 
 
 ## v1.1.16.hotfix
