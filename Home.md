@@ -2,6 +2,31 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 
 # Release notes
 
+## v2.0
+Significant changes some breaking api changes
+
+* The original EdEHR concept focused on the student experience. This release is focused on the instructor and course content creators. The V1 version of EdEHR did support these roles yet the user interface and code was very inconsistent. Mainly because the functions needed for these roles were being developed by exploring the needs of these users.  This V2 release has a more consistent approach to both the UI and the code behind.  This was a major rewrite. This included many changes and enhancements to the server API.
+* Complete rework of the instructor interface and workflow. Includes improved management class lists and whether students can work on an activity.  Also a really clean new interface for instructors to review student's work outside of the EHR. This makes it much easier to see exactly what work the student has done without the need to page through the EHR.
+* Improved seed (case study) management. Includes new view of the ehr content in a way that is easy to read and doesn't require extensive paging through the EHR interface.
+* When viewing the list of seeds you can now filter the list based on whether the content uses a particular EHR page. For example, you can select all seeds that contain vital signs data.
+* EHR changes include a new patient information banner that can be expanded to see details or collapsed to allow the user to have more screen space for working in the EHR
+* New menu and navigation systems that are consistent across the various user groups. Everyone sees the application banner. Instructors and students have their own second level application menu bar and their own drop down tool menu.
+* General usability improvements for both the student and instructor. 
+* Reduce confusion around Activity and Learning Object
+* Seed deletion and duplication fixing server side error response
+* Demo logout cleans up the database and removes all artifacts.
+* New branding
+* API Change: LearningObjects (assignments) now can provide count of all activities using them.
+* LTI error handling improved
+* Admin pages are much more complete. 
+* More extensive extraction of display text into components that, someday, can be translated.
+* Simulation time and EHR time format changes.  The EHR data now has a 'meta' element that contains the simulation time. This is largest ("most recent")  visit day and time. The EHR table forms with record headers make sure that new records are in chronological order (e.g. you can't create a record for a time before the current simulation time)
+The simulation time is recalculated after every page save.  
+* EHR page definitions and utilities are now shared between server and client
+* Admin seeds pages has a download all backup
+* Automatic database transformations happen when the server starts.  These handle conversion of visit time values from the previous 00:00 format to the new 0000 format and the creation of initial simulation time. These transformations work on all seeds and all student activity data records.
+
+
 ## v1.1.19.hf
 * Four significant additions: New ehr context banner, rewrite the About page, new calculating EHR types to support Hematology, and allow EHR users to submit, optional and completely anonymous feedback.
 * Context banner, In preparation of providing simulation controls (care giver name, profession, encounter day and time).
