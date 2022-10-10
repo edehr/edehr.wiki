@@ -1,6 +1,17 @@
 Welcome to the Educational Electronic Health Record (EdEHR) 
 
 # Release notes
+## v2.0.6
+* LTI user data is now updated. Before this one record type was not automatically updated unlike all the others.
+* Rework the user authorization sections to be more rigorous.  The changes include introducing expiry dates for all user access. The default is one day after which the user will need to return to the LMS to get a fresh token.
+* When user is actively using the EdEHR the buttons to activate the two demo modes are not visible.  Instead the user sees two buttons. One to return to their work and the other to exit.
+* If a user is working in the full demo and then uses an activity in an LMS the page load process stops the full demo and clears the data. TODO add a warning. (low priority).
+* Include a server side logger specifically for authorization. Always disabled. Use only in dev or test environments.
+* Error handling. Introduce an Errors and Page Not Found page.
+* Default to showing button labels for instructors.
+* Stylistic changes
+
+TODO fill in release notes for .1 to .5
 
 ## v2.0
 Significant changes some breaking api changes
