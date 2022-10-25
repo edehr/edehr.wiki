@@ -22,7 +22,7 @@ Technical
 
 
 
-## v2.0.6
+## v2.0.6 (includes everything from 2.0.1 to 2.0.6)
 
 EHR
 * Date of birth field now uses the person's age to compute the displayed year.  DoB is now on patient context banner.
