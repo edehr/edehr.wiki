@@ -17,16 +17,42 @@ Technical
 
 
 ## v2.0.6
-* LTI user data is now updated. Before this one record type was not automatically updated unlike all the others.
+* Date of birth field now uses the person's age to compute the displayed year.  DoB is now on patient context banner.
+* Remove need to set custom parameter when setting up LTI connections.  Now LMS administrator can create ONE connector to the EdEHR and then allow instructors to use this connector where ever. 
+* New activities are NOT linked to learning objects by the system (formerly done via the custom parameter). An instructor MUST select the learning object (or make and use a new one) when the activity is used the first time. This is essential before a student can use the activity link in the LMS.
+* Hematology pages updated based on collaboration with BCIT hematology team.
+* LTI user data is automatically updated if different from before. (Other objects like activity, consumer etc were automatically updated.)
 * Rework the user authorization sections to be more rigorous.  The changes include introducing expiry dates for all user access. The default is one day after which the user will need to return to the LMS to get a fresh token.
 * When user is actively using the EdEHR the buttons to activate the two demo modes are not visible.  Instead the user sees two buttons. One to return to their work and the other to exit.
 * If a user is working in the full demo and then uses an activity in an LMS the page load process stops the full demo and clears the data. TODO add a warning. (low priority).
 * Include a server side logger specifically for authorization. Always disabled. Use only in dev or test environments.
 * Error handling. Introduce an Errors and Page Not Found page.
 * Default to showing button labels for instructors.
+* Fix student was able to edit content after submit.
+* Instructors can evaluate student's work in either the condensed or the EHR view. Now these two views use the same controls for evaluation (before these controls were different and behaved differently.)
+* Instructors during evaluation of student work can now enter evaluation notes when viewing a record the dialog. The dialog now allows user to access content in the background.
+* Fix duplication of default (empty) seed.
+* Sort seed list.
+* Fix display of table embedded in another table row.
+* Fix tables that did not show all column names. 
+* Prevent use of full demo or EHR only demo when using a LTI connection. Prevent use of EHR Only demo when using Full demo.
 * Stylistic changes
 
-TODO fill in release notes for .1 to .5
+Technical
+* Rework the authorization process (LTI handling)
+* Api tracing
+* Prevent student's working data from getting into any logs.
+* Add Sentry to handle errors and send notifications in real time.
+* Update packages to keep project up to date and secure.
+* LTI defaults to student in the case it gets an unexpected user role from the LMS.
+* Fix page scrolling after closing a dialog box.
+* tracking down a page not found after student submits. The post-submit dialog shows the URL.
+* Added an Error page to the client side.
+* Improve experience when network to the api is broken.
+* If needing to display any JWT token in a debug console we use a hash so the real token is not shown and any data in that token is not accessible in the log files.
+* Display the app name and version in the footer.
+* Restore display of system message (error handling)
+
 
 ## v2.0
 Significant changes some breaking api changes
