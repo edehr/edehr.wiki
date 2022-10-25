@@ -13,6 +13,10 @@ Demo modes
 * The EHR only demo can now use files that are provided with the EdEHR (e.g. no files uploaded to an instance of EdEHR)
 * The EHR only demo has a download feature!  This makes it really easy to extend a demo case study and save the new work. This saved copy can be imported into a case study (seed) later.
 
+Medications and MAR
+* Single medication per MAR
+* Condense format to see more per page.
+
 EdEHR
 * Split the about pages into three:  the EdEHR project, the edehr.org SaaS and collaborations.
 
