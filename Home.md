@@ -1,6 +1,21 @@
 Welcome to the Educational Electronic Health Record (EdEHR) 
 
 # Release notes
+## v2.0.7
+* Split the about pages into three:  the EdEHR project, the edehr.org SaaS and collaborations.
+* Instructor's class list is now sorted by student name throughout the app.
+* The EHR condensed view now displays content for large text fields.
+* The EHR only demo can now be run with different case studies by specify the case study key. Currently just three available: wound, pbf, and erin2Seed. More will come.  These are used in the new about collaboration pages.
+* The EHR only demo can now use files that are provided with the EdEHR (e.g. no files uploaded to an instance of EdEHR)
+* The EHR only demo has a download feature!  This makes it really easy to extend a demo case study and save the new work. This saved copy can be imported into a case study (seed) later.
+* When viewing activity list you can now also see the associated learning object. This is to help D2L users who only see the LTI connection name for activities.
+
+Technical
+* Compress static files coming from server to improve page loading speed significantly
+* JWT tokens have expiry (before they were open ended)
+
+
+
 ## v2.0.6
 * LTI user data is now updated. Before this one record type was not automatically updated unlike all the others.
 * Rework the user authorization sections to be more rigorous.  The changes include introducing expiry dates for all user access. The default is one day after which the user will need to return to the LMS to get a fresh token.
