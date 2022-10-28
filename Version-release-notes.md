@@ -1,6 +1,47 @@
 Welcome to the Educational Electronic Health Record (EdEHR) 
 
 # Release notes
+
+## v2.0.8
+Instructor experience
+- EHR condensed view sorts side menu
+- Condensed see view shows details about the seed
+- On the course list, to compensate for a problem with D2L, we'll show the Learning Object name beside the activity name
+- Default to show button labels for instructors
+
+Student experience
+- Make inactive EHR tab more clickable. (e.g. see Integumentary
+- DoB works on the patient banner and the demographics
+
+Demo modes
+- Introduce multiple sample cases for EHR only demo
+- EHR only demo now lets user save the case study to a file that can later be imported into a case study seed
+- Display sim time on EHR only banner
+- Update the EHR sim time when the case study is loaded and after every user edit
+
+Medications and MAR
+- MARs use the simulated visit day and time so now Mar "today" is based on sim time.
+- Overdue flag for medications past current sim time.
+- MAR option for each medication separate from others. (Key ask from stakeholders.)
+- Mar today page content is now more compact
+- MAR uses 24hr time format instead of the former 00:00 format
+
+EdEHR
+- Place link to version release notes into footer.
+- About pages reworked.  Three sections: the EdEHR project, the [edehr.org](http://edehr.org/) services, and collaborations.
+	- Collaboration pages for hematology, wound assessment, Erin Johns, pharmacy technician,  chemistry and histology
+	- Hematology and Wound both have screen shots to illustrate and click through into the EHR only demo to let user try the case study.
+
+Technical
+- Extend token expiry until app can better handle expiry
+- Speed up page loading by using gzip in nginx
+- Move some code to client side for production
+- Move client side EHR def files to a location that matches server side
+- Move common code, client side, to common directory 
+- Move updateEhrDataMeta to common location to share with client 
+- LTI verification code now uses async to respond to errors without crashing the app.
+- Sim time calculation fixed
+
 ## v2.0.7
 
 Instructors
