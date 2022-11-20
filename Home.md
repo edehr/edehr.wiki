@@ -1,7 +1,6 @@
 Welcome to the Educational Electronic Health Record (EdEHR) 
 
-## Current version is v2.0.6
-Current released version is 2.0.6.  The version 2.0.7 is under development.  
+## Current version is v2.0.10
 To learn what is in a release see the release notes page here
 [Version-release-notes](./Version-release-notes)
 
