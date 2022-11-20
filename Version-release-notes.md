@@ -2,6 +2,33 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 
 # Release notes
 
+## v2.0.10
+- Navigation panel. Change font size and indentation to make it much easier to see the different levels.
+- Students can now find their instructor's comments directly via the Student Tools menu. 
+- For EdEHR admin problem solving, improved the LMS consumer page and added a download data button. Instructors can collect this information via the LMS menu option on the Teacher Tools menu.
+- Visit sim time accepts times down to the minute. And can set a time earlier than current sim time. 
+- All EHR dialogs now have a banner with key patient information.
+- Patient name is now always UPPER last name.
+- Covid vaccine, Psychosocial layout
+
+
+## v2.0.9
+- Revised documentation for instructors, content creators and students.
+- EHR dialog 
+   - continuous validation and error checking. 
+- AppDialog code is reduced, simplified and much easier to work with, and the layout is more consistent
+  - Header now sticks to the top so the control buttons and error text are always easy to access.
+- Vitals CVP changed from number to text to match other vital sign inputs
+- Vitals chart oxygen was not displayed. Fixed
+- Vitals add blood glucose
+- Vitals remove 00:00 formatted time value
+- Medications - show schedule options for both scheduled and prn.
+- MAR page layout revised to be come compact
+- MAR add PRN and place at top
+- New layout for MAR Summary tab
+- New layout for MAR dialog. Show medication instructions.
+- Hematology; add validation to PBF and fix calculations on bad input.
+
 ## v2.0.8
 Instructor experience
 - EHR condensed view sorts side menu
