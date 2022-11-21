@@ -3,6 +3,8 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 # Release notes
 
 ## v2.0.10
+2022/11/20
+
 - Navigation panel. Change font size and indentation to make it much easier to see the different levels.
 - Students can now find their instructor's comments directly via the Student Tools menu. 
 - For EdEHR admin problem solving, improved the LMS consumer page and added a download data button. Instructors can collect this information via the LMS menu option on the Teacher Tools menu.
@@ -13,6 +15,8 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 
 
 ## v2.0.9
+2022/11/06
+
 - Revised documentation for instructors, content creators and students.
 - EHR dialog 
    - continuous validation and error checking. 
@@ -30,6 +34,8 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 - Hematology; add validation to PBF and fix calculations on bad input.
 
 ## v2.0.8
+2022/10/28
+
 Instructor experience
 - EHR condensed view sorts side menu
 - Condensed see view shows details about the seed
@@ -70,6 +76,7 @@ Technical
 - Sim time calculation fixed
 
 ## v2.0.7
+2022/10/21
 
 Instructors
 * Instructor's class list is now sorted by student name throughout the app.
@@ -95,6 +102,7 @@ Technical
 
 
 ## v2.0.6 (includes everything from 2.0.1 to 2.0.6)
+2022/10/9
 
 EHR
 * Date of birth field now uses the person's age to compute the displayed year.  DoB is now on patient context banner.
@@ -149,6 +157,8 @@ Technical
 
 
 ## v2.0
+2022/08/30
+
 Significant changes some breaking api changes
 
 * The original EdEHR concept focused on the student experience. This release is focused on the instructor and course content creators. The V1 version of EdEHR did support these roles yet the user interface and code was very inconsistent. Mainly because the functions needed for these roles were being developed by exploring the needs of these users.  This V2 release has a more consistent approach to both the UI and the code behind.  This was a major rewrite. This included many changes and enhancements to the server API.
