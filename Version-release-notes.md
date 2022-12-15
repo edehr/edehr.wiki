@@ -2,6 +2,15 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 
 # Release notes
 
+## v2.0.11 and v2.0.12
+- Add code status and admission notes to the visit details and location record.
+- Add a Discharge Plan page
+- Fix the Discharge Summary to display more information
+- Resolve issue when editing date of birth. (Note that the year is ignored in the DoB field. It is calculated based on "age" plus the month and day in the DoB field.
+- Transfer the code status from the visit record to the patient banner.
+- Fix the dialog layout.
+- Add the user id to the auth token data
+
 ## v2.0.10
 2022/11/20
 
