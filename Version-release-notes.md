@@ -2,9 +2,50 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 
 # Release notes
 
+## V2.1.5
+- Update the server to use latest most secure NodeJs. Update from v14 to v18
+- 
+
+
+## V2.1.4
+- Issue [1038](https://github.com/edehr/edehr/issues/1038)- EHR Tables with check sets now show proper labels and not the database keys
+- Deal with some tech debt around handling of checksets
+- Patient DoB works great. It now properly handles changes to the patient age and users edit DoB via a dialog that lets them edit the month and day (leaving the year to the calculation).
+
+
+
+## V2.1.3
+- Fix crash if condensed view encountered any EHR data that had the meta information before any page data.
+
+Technical
+- Introduce a new env var VOLUME_STORAGE to allow better control of where database is located.  Precursor to using DO volumes to place the databases into a storage that is encrypted at rest.
+
+## V2.1.2 (includes V2.1.1)
+- LMS pages left hand navigation can be collapsed
+- Condensed view lets users collapse EHR tables
+- Fix issue with unlinked activities that prevented instructors from working with their course listings.
+- Fixed issue with clearing previous visit information when user authorizes from LTI
+- Fix problem with Safari that prevented iPhone mobile support.
+
+
+# V2.1.0
+
+Major updates.
+- Draft reports/assessments
+- Verification process for reports/assessments
+- Student dashboard with listing of all their activities. Allows students to see all instructor feedback in one place and to switch to other activities from withing the application.
+- Using a new look ahead module. (The previous one was no longer being maintained and it would not close on tab out to next input.)
+- LMS pages have left hand navigation to make it easier to find everything. Tool menu is still in place.
+
+Minor changes
+- Improve management of simulation day/time
+- Instructors: sort activities
+- Improve the EHR nav panel "has data" indicators. Before these would report data when in fact the page had just an empty table.
+- Reduce tech debt throughout all code areas that were touched to implement draft row feature.
+
 ## v2.0.11 and v2.0.12
-- Add code status and admission notes to the visit details and location record.
-- Add a Discharge Plan page
+- EHR: Add code status and admission notes to the visit details and location record.
+- EHR: Add a Discharge Plan page
 - Fix the Discharge Summary to display more information
 - Resolve issue when editing date of birth. (Note that the year is ignored in the DoB field. It is calculated based on "age" plus the month and day in the DoB field.
 - Transfer the code status from the visit record to the patient banner.
