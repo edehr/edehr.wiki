@@ -4,8 +4,9 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 
 ## V2.1.5
 - Update the server to use latest most secure NodeJs. Update from v14 to v18
-- 
-
+ 
+Technical
+- Introduce a new env var VOLUME_STORAGE to control where the database is located.  This is needed to consider using DO volumes which will encrypt data at rest.
 
 ## V2.1.4
 - Issue [1038](https://github.com/edehr/edehr/issues/1038)- EHR Tables with check sets now show proper labels and not the database keys
