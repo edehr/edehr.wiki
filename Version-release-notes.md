@@ -2,6 +2,27 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 
 # Release notes
 
+## V2.2.0
+This update includes V2.1.6 through to v2.1.9. Most of those versions were dedicated to exploring the results available in 2.2.0
+
+### Technical
+- In the EHR data (case study and student activity data), every row of every table now contains an ID.  This was not needed during the prototype stages because this simulated EHR did not cross reference rows from table to table.  Then, last year, we started a first attempt to cross reference the CBC blood analysis results with a hematology PBF review.  The CBC results are embedded in the PBF review. That was a simple one-to-one relationship. Going forward we need to cross reference a medication order with many medication administration records (MARs).  That is what made the requirement for rowIds so immediate.  Inserting a new rowId into existing data and any data that may be imported in the future is also critical and addressed in this release.
+- In the EHR data, pages may have more than one table. E.g. on the MedLab Hematology page there is the CBC and PBF tables. When the EdEHR was prototyped it was OK if these tables had elements with the same key. For example name, profession, day and time (simulation time). But this occasionally caused data from one table to show up in the other.  This V2.2.0 release fixes this by giving these fields a unique key composed of the table's key, plus '_', plus the original key. (i.e. 'table_name').  Careful database upgrades were needed as well as testing.
+- Changes to EHR data is logged on the server for 14 days. 
+
+
+### EHR updates
+- Allergies. Changes are updated on the patient banner. KNA is shown for no known allergies. (User needs to clear the allergies field, for now.)
+- Patient banner shows "Code Status" taken from the Current Visit / Admissions page form.  Use this for DNR and MOST status codes.
+- Patient weight is more visible on the banner, especially on the medication order and MAR dialogs.
+- Patient diagnosis can be changed on the Current Visit /Admissions page. Select the Diagnostics tab. Add a new record. The latest diagnosis will appear on the patient banner, same as does the Location.
+- The chart on the Vital Signs page is now sorted.  In fact, all tables will sort by simulation time.
+- Introducing a new main navigation area "Med Lab".  This now holds the Hematology page used by med lab technologists.  
+
+.... this is a work in progress ... back soon to add more
+
+
+
 ## V2.1.5
 - Update the server to use latest most secure NodeJs. Update from v14 to v18
  
