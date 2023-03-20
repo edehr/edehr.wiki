@@ -17,9 +17,14 @@ This update includes V2.1.6 through to v2.1.9. Most of those versions were dedic
 - Patient weight is more visible on the banner, especially on the medication order and MAR dialogs.
 - Patient diagnosis can be changed on the Current Visit /Admissions page. Select the Diagnostics tab. Add a new record. The latest diagnosis will appear on the patient banner, same as does the Location.
 - The chart on the Vital Signs page is now sorted.  In fact, all tables will sort by simulation time.
-- Introducing a new main navigation area "Med Lab".  This now holds the Hematology page used by med lab technologists.  
+- Introducing a new main navigation area "Med Lab".  This now holds the Hematology page used by med lab technologists. This is essentially a Lab Information System (LIS) region that in real life systems would be a separate application.  Someday, the EdEHR can split this region off and make the application look more like an LIS.
+- Fields that are mandatory now have coloured labels (red) to indicate they are required.
+- EHR pages use tabs more to display their content. See, for example, Patient Profile / Surgical history. Tabs like this were used on some pages (e.g. Current Visit / Integumentary) but now tabs are used across more pages. Especially see the work in progress area below.
+- Hematology (Med Lab) report now requires Segmented Neutrophil.  Calculations are fixed. All issues with the record header ought to be resolved.
 
-.... this is a work in progress ... back soon to add more
+
+### EHR Work In Progress
+New lab requisitions, lab reports, medication orders, MARs are all actively being developed.  Try them out.  They will be ready for your use in content creation soon.
 
 
 
