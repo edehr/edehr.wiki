@@ -29,30 +29,35 @@ New lab requisitions, lab reports, medication orders, MARs are all actively bein
 
 ***
 
-## V2.1.9 March 7 2023
+## V2.1.9 2023-03-07
 See above
 
+## V2.1.8 2023-02-14
 
-## V2.1.5
+## V2.1.7 2023-02-13
+
+## V2.1.6 2023-02-05
+
+## V2.1.5 2023-02-03
 - Update the server to use latest most secure NodeJs. Update from v14 to v18
  
 Technical
 - Introduce a new env var VOLUME_STORAGE to control where the database is located.  This is needed to consider using DO volumes which will encrypt data at rest.
 
-## V2.1.4
+## V2.1.4 2023-02-02
 - Issue [1038](https://github.com/edehr/edehr/issues/1038)- EHR Tables with check sets now show proper labels and not the database keys
 - Deal with some tech debt around handling of checksets
 - Patient DoB works great. It now properly handles changes to the patient age and users edit DoB via a dialog that lets them edit the month and day (leaving the year to the calculation).
 
 
 
-## V2.1.3
+## V2.1.3 2023-01-31
 - Fix crash if condensed view encountered any EHR data that had the meta information before any page data.
 
 Technical
 - Introduce a new env var VOLUME_STORAGE to allow better control of where database is located.  Precursor to using DO volumes to place the databases into a storage that is encrypted at rest.
 
-## V2.1.2 (includes V2.1.1)
+## V2.1.2 & V2.1.1 2023-01-28
 - LMS pages left hand navigation can be collapsed
 - Condensed view lets users collapse EHR tables
 - Fix issue with unlinked activities that prevented instructors from working with their course listings.
@@ -60,8 +65,7 @@ Technical
 - Fix problem with Safari that prevented iPhone mobile support.
 
 
-# V2.1.0
-
+# V2.1.0 2023-01-23
 Major updates.
 - Draft reports/assessments
 - Verification process for reports/assessments
@@ -75,7 +79,7 @@ Minor changes
 - Improve the EHR nav panel "has data" indicators. Before these would report data when in fact the page had just an empty table.
 - Reduce tech debt throughout all code areas that were touched to implement draft row feature.
 
-## v2.0.11 and v2.0.12
+## V2.0.11 & V2.0.12 2022-12-15
 - EHR: Add code status and admission notes to the visit details and location record.
 - EHR: Add a Discharge Plan page
 - Fix the Discharge Summary to display more information
@@ -84,8 +88,7 @@ Minor changes
 - Fix the dialog layout.
 - Add the user id to the auth token data
 
-## v2.0.10
-2022/11/20
+## v2.0.10 2022-11-20
 
 - Navigation panel. Change font size and indentation to make it much easier to see the different levels.
 - Students can now find their instructor's comments directly via the Student Tools menu. 
@@ -96,8 +99,7 @@ Minor changes
 - Covid vaccine, Psychosocial layout
 
 
-## v2.0.9
-2022/11/06
+## v2.0.9 2022-11-06
 
 - Revised documentation for instructors, content creators and students.
 - EHR dialog 
@@ -115,8 +117,7 @@ Minor changes
 - New layout for MAR dialog. Show medication instructions.
 - Hematology; add validation to PBF and fix calculations on bad input.
 
-## v2.0.8
-2022/10/28
+## v2.0.8 2022-10-28
 
 Instructor experience
 - EHR condensed view sorts side menu
@@ -157,8 +158,7 @@ Technical
 - LTI verification code now uses async to respond to errors without crashing the app.
 - Sim time calculation fixed
 
-## v2.0.7
-2022/10/21
+## v2.0.7 2022-10-21
 
 Instructors
 * Instructor's class list is now sorted by student name throughout the app.
@@ -183,8 +183,7 @@ Technical
 
 
 
-## v2.0.6 (includes everything from 2.0.1 to 2.0.6)
-2022/10/9
+## V2.0.1 to V2.0.6 2022-10-9
 
 EHR
 * Date of birth field now uses the person's age to compute the displayed year.  DoB is now on patient context banner.
@@ -238,8 +237,7 @@ Technical
 
 
 
-## v2.0
-2022/08/30
+## v2.0 2022-08-30
 
 Significant changes some breaking api changes
 
@@ -265,7 +263,7 @@ The simulation time is recalculated after every page save.
 * Automatic database transformations happen when the server starts.  These handle conversion of visit time values from the previous 00:00 format to the new 0000 format and the creation of initial simulation time. These transformations work on all seeds and all student activity data records.
 
 
-## v1.1.19.hf
+## V1.1.19 2022-06-09
 * Four significant additions: New ehr context banner, rewrite the About page, new calculating EHR types to support Hematology, and allow EHR users to submit, optional and completely anonymous feedback.
 * Context banner, In preparation of providing simulation controls (care giver name, profession, encounter day and time).
 * * Moved the EHR context banner to just under the second top level menu.  Now there is the application level (Home, About, etc) then, for instructors there is a second level with actions for instructors and content creators, and now for all a new level for users viewing and working with EHR pages there is now the simulation context banner.
@@ -283,7 +281,7 @@ The simulation time is recalculated after every page save.
 
 * Reintroduced the collection of feedback from students after submission.
 
-## v1.1.18.hf
+## v1.1.18.hf 2022-05-30
 * Hematology custom page with two tables: CBC and PBF
 ** The key feature required is for the create a PBF dialog to appear based on a button on every CBC data row. The PBF dialog needs to embed the CBC row data. 
 * Add ehr_embedded to the dataInputTypes and embedRef to the elementProperties
@@ -297,7 +295,7 @@ Redo the events that operate the report pdf-like view. Using the event bus to al
 ** Compact form layout and update PBF report icon
 * Keep hotfix from version v1.1.16.
 
-## v1.1.17.hf
+## v1.1.17.hf 2022-05-22
 
 * Add a new way to display a row of a ehr table as a pdf like report.
 * Begin work on a Hematology custom page
@@ -306,7 +304,7 @@ Redo the events that operate the report pdf-like view. Using the event bus to al
 * Keep hotfix from version v1.1.16.
 
 
-## v1.1.16.hotfix
+## v1.1.16 2022-05-17
 * Critical fix required to prevent the demonstration mode logout from deleting the main consumer data. Fortunately this only affected one user with no critical data loss. The hotfix prevents the logout from calling the API. See comments in the code to address the problem long term.
 
 ## v1.1.16
@@ -316,7 +314,7 @@ Redo the events that operate the report pdf-like view. Using the event bus to al
 * Add an EHR only demo feature so everyone can see what the EHR looks like without needing to set up a learning management system or the need to run the full demo (available by request to info@edehr.org)
 
 
-## v1.1.15
+## v1.1.15 2022-05-02
 * Patient information
    * Able to retrieve and use patient information in a number of locations, including banners and in new data fields
    * New patient data handling
@@ -337,7 +335,7 @@ Redo the events that operate the report pdf-like view. Using the event bus to al
 * Place cancel and, if used, save button at the top of dialogs to make it easier to close them, especially if they are very long. 
 
 
-## v1.1.14
+## v1.1.14 2022-04-30
 * Add new datatypes VisitDay and VisitTime
 ** VisitDay is the current hospital visit day: 0, 1, 2, 3, 4
 ** VisitTime is presented as a drop down list with options from 00:00, 00:30, 01:00, .... 23:30
@@ -347,13 +345,13 @@ Redo the events that operate the report pdf-like view. Using the event bus to al
 * Fix some LTI error handling.  For example, if a LMS configuration uses the wrong key or secret the user will now see an error message and not just a spinning wheel.
 
 
-## v1.1.13
+## v1.1.13 2022-04-27
 * Prevent instructor from editing content while evaluating student work
 * Fix defect in API error handling
 * Create a means to edit the demo LMS activities
 * fix how we obtain the app version (e.g. v.1.13)
 
-## v1.1.12
+## v1.1.12 2022-04-21
 * Add blood analysis form and hematology page
 * Enhance lab requisition ehr form
 * Automate the extraction of EHR configuration from the spreadsheet.
@@ -367,7 +365,7 @@ Redo the events that operate the report pdf-like view. Using the event bus to al
    * Then had to fix many lint errors.
 
 
-## v1.1.11
+## v1.1.11 2022-04-12
 * Server side tooling
 * Add API end points. Include query consumers/seeds and clean up old demo consumers and objects
 * API token needed to access these end points.
@@ -377,7 +375,7 @@ Redo the events that operate the report pdf-like view. Using the event bus to al
 * Update demo unit test to reflect changes to demo user list
 
 
-## V1.1.10
-* Add ability for user (instructor) to switch role (student)
+## V1.1.10 2022-04-01
+* Add ability for user (instructor) to switch role (student) (later found this to be completely unusable)
 * In the evaluation section make the return to classlist affordance a button and place it in a more logical location
 
