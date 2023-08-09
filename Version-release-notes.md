@@ -2,7 +2,7 @@ Welcome to the Educational Electronic Health Record (EdEHR)
 
 # Release notes
 
-## V2.2.0 March 19 2023
+# V2.2.0 March 19 2023
 This update includes V2.1.6 through to v2.1.9. Most of those versions were dedicated to exploring the results available in 2.2.0
 
 ### Technical
