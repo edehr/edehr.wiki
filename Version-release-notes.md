@@ -1,9 +1,9 @@
-- [V2.3](https://github.com/edehr/edehr/wiki/V2.3)
+- [V2.3](https://github.com/edehr/edehr/wiki/V2.3) July, August 2023
     - [V2.3.3 2023‐08‐08](https://github.com/edehr/edehr/wiki/V2.3.3-2023%E2%80%9008%E2%80%9008)
     - [V2.3.2 2023‐08‐04](https://github.com/edehr/edehr/wiki/V2.3.2-2023%E2%80%9008%E2%80%9004)
     - [V2.3.1 2023‐08‐02](https://github.com/edehr/edehr/wiki/V2.3.1-2023%E2%80%9008%E2%80%9002)
     - [V2.3.0 2023‐07‐23](https://github.com/edehr/edehr/wiki/V2.3.0-2023%E2%80%9007%E2%80%9023)
-- [V2.2](https://github.com/edehr/edehr/wiki/V2.2)
+- [V2.2](https://github.com/edehr/edehr/wiki/V2.2) March to July 2023
     - [V2.2.7 2023‐07‐24](https://github.com/edehr/edehr/wiki/V2.2.7-2023%E2%80%9007%E2%80%9024)
     - [V2.2.6 2023 05 24](https://github.com/edehr/edehr/wiki/V2.2.6-2023-05-24)
     - [V2.2.5 2023 04 19](https://github.com/edehr/edehr/wiki/V2.2.5-2023-04-19)
@@ -12,9 +12,9 @@
     - [V2.2.2 2023 04 04](https://github.com/edehr/edehr/wiki/V2.2.2-2023-04-04)
     - [V2.2.1 2023 03 26](https://github.com/edehr/edehr/wiki/V2.2.1-2023-03-26)
     - [V2.2.0 2023 03 19](https://github.com/edehr/edehr/wiki/V2.2.0-2023-03-19)
-- V2.1
+- V2.1 Jan to March 2023
     - [V2.1.x 2023‐Jan to July](https://github.com/edehr/edehr/wiki/V2.1.x-2023%E2%80%90Jan-to-July)
-- V2.0
+- V2.0 Sept to Dec 2022
     - [V2.0.x 2022‐Sept to Dec](https://github.com/edehr/edehr/wiki/V2.0.x-2022%E2%80%90Sept-to-Dec)
-- V1.1
+- V1.1 April to Aug 2022
     - [V1.1.x Release notes](https://github.com/edehr/edehr/wiki/V1.1.x-Release-notes)
