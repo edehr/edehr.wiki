@@ -1,5 +1,3 @@
-- [Home](https://github.com/edehr/edehr/wiki)
-- [Demonstration videos](https://github.com/edehr/edehr/wiki/Demonstration-videos)
 - V2.3
   - [V2.3.3 2023‐08‐08](https://github.com/edehr/edehr/wiki/V2.3.3-2023%E2%80%9008%E2%80%9008)
   - [V2.3.2 2023‐08‐04](https://github.com/edehr/edehr/wiki/V2.3.2-2023%E2%80%9008%E2%80%9004)
@@ -20,5 +18,3 @@
   - [V2.0.x 2022‐Sept to Dec](https://github.com/edehr/edehr/wiki/V2.0.x-2022%E2%80%90Sept-to-Dec)
 - V1.1
   - [V1.1.x Release notes](https://github.com/edehr/edehr/wiki/V1.1.x-Release-notes)
-
-- [Version release notes](https://github.com/edehr/edehr/wiki/Version-release-notes)
