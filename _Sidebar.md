@@ -1,4 +1,5 @@
 - [V2.3](https://github.com/edehr/edehr/wiki/V2.3)
+  - [V2.3.4 2023‐08‐14](https://github.com/edehr/edehr/wiki/v2.3.4-2023-08-14)
   - [V2.3.3 2023‐08‐08](https://github.com/edehr/edehr/wiki/V2.3.3-2023%E2%80%9008%E2%80%9008)
   - [V2.3.2 2023‐08‐04](https://github.com/edehr/edehr/wiki/V2.3.2-2023%E2%80%9008%E2%80%9004)
   - [V2.3.1 2023‐08‐02](https://github.com/edehr/edehr/wiki/V2.3.1-2023%E2%80%9008%E2%80%9002)
